@@ -1,0 +1,206 @@
+/* Green Leaf Community Market */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background-color: #f6f9f4;
+  color: #2b3a2f;
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 6%;
+  background: linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.9)), url("spinach.jpg") center/cover;
+  border-bottom: 3px solid #2e8b57;
+}
+
+.logo {
+  font-weight: bold;
+  color: #1f6b3a;
+  letter-spacing: 2px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #1b3a26;
+  font-weight: 600;
+  margin-left: 20px;
+}
+
+nav a:hover {
+  color: #f59e0b;
+}
+
+/* BUTTONS */
+button {
+  background-color: #f59e0b;
+  color: white;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 25px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #d98400;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 70px 6%;
+  background: linear-gradient(135deg, #14532d, #2e8b57);
+  color: white;
+}
+
+.hero h1 {
+  font-size: 50px;
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  margin-bottom: 25px;
+}
+
+.hero-img img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 20px;
+  border: 5px solid white;
+}
+
+/* ABOUT */
+.ABOUT {
+  max-width: 850px;
+  margin: 50px auto;
+  padding: 35px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.ABOUT h2 {
+  color: #1f6b3a;
+  margin-bottom: 15px;
+}
+
+.ABOUT h3 {
+  margin: 20px 0 10px;
+}
+
+.ABOUT ol {
+  list-style-position: inside;
+}
+
+/* PRODUCTS */
+.Products {
+  padding: 30px 6% 60px;
+  text-align: center;
+}
+
+.Products > h2 {
+  color: #14532d;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.card-img {
+  width: 260px;
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.card-img:hover {
+  transform: translateY(-8px);
+}
+
+.card-img img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card-img h3 {
+  color: #2e8b57;
+  margin: 5px 0 12px;
+}
+
+/* NEWSLETTER */
+.newsletter {
+  text-align: center;
+  padding: 50px 6%;
+  margin: 0 6% 50px;
+  background-color: #14532d;
+  color: white;
+  border-radius: 15px;
+}
+
+.newsletter p {
+  margin-bottom: 20px;
+}
+
+.form form {
+  display: inline-block;
+  text-align: left;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.form input {
+  width: 300px;
+  max-width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 5px;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #0f3d22;
+  color: #cfe8d4;
+}
+
+/* PHONES */
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .hero {
+    text-align: center;
+    justify-content: center;
+  }
+  .hero h1 {
+    font-size: 36px;
+  }
+}
